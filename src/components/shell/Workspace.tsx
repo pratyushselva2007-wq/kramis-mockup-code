@@ -12,7 +12,7 @@ export const workflow = [
 ] as const
 
 function Wordmark({ className = '' }: { className?: string }) {
-  return <div className={`wordmark ${className}`}><span className="brand-icon"><Layers3 size={18} aria-hidden="true" /></span><span>SimKernel</span><span className="version">v0.4-R&amp;D</span></div>
+  return <div className={`wordmark ${className}`}><span className="brand-icon"><Layers3 size={18} aria-hidden="true" /></span><span>kramis</span><span className="version">v0.4-R&amp;D</span></div>
 }
 
 export function Workspace({ demo, children }: { demo: Demo; children: ReactNode }) {

@@ -69,7 +69,7 @@ export function WorldCalibration({ demo }: { demo: Demo }) {
       <div className="grid-stack world-analysis">
         <Panel title="Blind Historical Holdout Backtest" icon={<ChartNoAxesCombined size={16} />} detail={<span className="panel-code mono">WEEKS 1–16</span>} className="chart-panel">
           <div className="backtest-metrics">
-            <div><p>SimKernel · Holdout MAPE</p><strong className="kpi text-a">{scenario.benchmarks[0][1]}</strong></div>
+            <div><p>kramis · Holdout MAPE</p><strong className="kpi text-a">{scenario.benchmarks[0][1]}</strong></div>
             <div><p>Naive LLM Swarm</p><strong className="kpi quiet">{scenario.benchmarks[1][1]}</strong></div>
             <span className="fixture-note mono">Illustrative weekly series</span>
           </div>

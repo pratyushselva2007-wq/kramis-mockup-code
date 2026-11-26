@@ -1,4 +1,4 @@
-# MOCKUP_SPEC.md — SimKernel Clickable Pitch Prototype
+# MOCKUP_SPEC.md — kramis Clickable Pitch Prototype
 
 **Document Purpose:** Complete Frontend Prototyping & Visual Mockup Specification  
 **Target Artifact:** Single-Page Interactive Web Prototype (Frontend-Only, Zero Backend)  
@@ -12,9 +12,9 @@
 ### 1.1 The 3-Minute Pitch Story
 During a live 3-minute evaluation, the presenter must dismantle two immediate reviewer skepticisms: *"Isn't this just a ChatGPT persona wrapper?"* and *"Why would a risk team or ministry trust a simulated output?"* The mockup proves four sequential truths through live interaction:
 
-1. **Historical Grounding Before Prediction (0:00–0:50):** SimKernel does not prompt an AI to guess the future. It aligns population marginals (India-calibrated or Bring-Your-Own-Data) and calibrates behavioral parameters via **Differentiable ABM Physics (GradABM)** and **Double-Flow Neural Posterior Estimation (SBI)** against real historical holdouts—beating naive LLM swarms on error, runtime (11 min vs. 28 hrs), and cost (₹112 vs. ₹22,500).
+1. **Historical Grounding Before Prediction (0:00–0:50):** kramis does not prompt an AI to guess the future. It aligns population marginals (India-calibrated or Bring-Your-Own-Data) and calibrates behavioral parameters via **Differentiable ABM Physics (GradABM)** and **Double-Flow Neural Posterior Estimation (SBI)** against real historical holdouts—beating naive LLM swarms on error, runtime (11 min vs. 28 hrs), and cost (₹112 vs. ₹22,500).
 2. **Counterfactual Branching & Conservation Integrity (0:50–1:50):** At any tick (`T=30`), the analyst forks parallel counterfactual universes (`Branch B`, `Branch C`) while an automated conservation ledger guarantees zero arithmetic hallucination (`Δ Cash = ₹0.000`).
-3. **Why Spreadsheets Miss Loopholes & How We Beat LLM Compute Walls (1:50–2:35):** SimKernel exposes emergent gaming/arbitrage cohorts at shock points (`T=34` / `T=42`) via **Surprise-Gated Staged Semantic Distillation**—routing 95% of ticks through ultra-fast vectorized math/distilled surrogates while isolating constrained LLM reasoning strictly to shock archetypes.
+3. **Why Spreadsheets Miss Loopholes & How We Beat LLM Compute Walls (1:50–2:35):** kramis exposes emergent gaming/arbitrage cohorts at shock points (`T=34` / `T=42`) via **Surprise-Gated Staged Semantic Distillation**—routing 95% of ticks through ultra-fast vectorized math/distilled surrogates while isolating constrained LLM reasoning strictly to shock archetypes.
 4. **Actionable, Compliant Decision Deliverable (2:35–3:00):** Outputs an audit-ready **Go / Redesign Verdict**, quantifies crores of leakage avoided, warns where real-world human micro-validation is mandatory (preventing synthetic echo chambers), and seals an immutable **DPDP-Compliant Run Manifest**.
 
 ### 1.2 Explicit Simulation Boundary (Strict Rules for Builder Agent)
@@ -100,7 +100,7 @@ During a live 3-minute evaluation, the presenter must dismantle two immediate re
 ### Persistent Global Workspace Shell (Present on All 4 Screens)
 
 * **Top Pitch Header Bar (`52px` height, `#0F172A`):**
-  * *Left:* Brand Mark (`SimKernel` monospace badge + `v0.4-R&D` pill) + Vertical Divider + **Demo Scenario Switcher Segmented Control**:
+  * *Left:* Brand Mark (`kramis` monospace badge + `v0.4-R&D` pill) + Vertical Divider + **Demo Scenario Switcher Segmented Control**:
     * Option 1 (Active Default): `Scenario A: Fintech UPI Credit & Cashback`
     * Option 2: `Scenario B: Municipal Transit & EV Subsidy`
   * *Center-Right Live Engine Telemetry Pills:*
@@ -124,7 +124,7 @@ During a live 3-minute evaluation, the presenter must dismantle two immediate re
 
 ### Screen 1: World & Calibration (`1. World & Calibration`)
 
-* **Purpose in Pitch Demo:** Prove within the first 50 seconds that SimKernel ingests structured real/synthetic emerging-market populations and rigorously calibrates behavioral parameters against blind historical outcomes before running forward simulations.
+* **Purpose in Pitch Demo:** Prove within the first 50 seconds that kramis ingests structured real/synthetic emerging-market populations and rigorously calibrates behavioral parameters against blind historical outcomes before running forward simulations.
 * **Layout Grid:** Two-column asymmetric grid (`42% Left Intake & Constraints` / `58% Right Calibration & Posterior Proof`).
 
 #### Left Zone: Population Synthesis & World IR Constraints
@@ -139,13 +139,13 @@ During a live 3-minute evaluation, the presenter must dismantle two immediate re
 #### Right Zone: Unscaled R&D Spotlight — Historical Backtest & Posterior Ambiguity
 * **Card 1C — Blind Historical Holdout Backtest Chart:**
   * Line + Shaded Area Chart (`Holdout Period: Weeks 1–16`).
-  * Plots three curves: **Actual Real-World Ground Truth** (Solid Charcoal `#0F172A`), **SimKernel Calibrated Median + 10th–90th Band** (Cobalt `#2563EB` + wash), and **Naive LLM Swarm Baseline** (Dashed Gray `#94A3B8` visibly under-predicting volatility/drift).
+  * Plots three curves: **Actual Real-World Ground Truth** (Solid Charcoal `#0F172A`), **kramis Calibrated Median + 10th–90th Band** (Cobalt `#2563EB` + wash), and **Naive LLM Swarm Baseline** (Dashed Gray `#94A3B8` visibly under-predicting volatility/drift).
 * **Card 1D — Double-Flow NPE Posterior Density Plot (Unscaled R&D Spotlight):**
   * *R&D Callout Badge:* `R&D Core: Double-Flow NPE (SBI)`
   * Interactive 1D/2D density plot showing **Bimodal Posterior Recovery** over behavioral parameters (e.g., *Mode 1: Genuine Liquidity Need [62% mass]* vs. *Mode 2: Opportunistic Promo Gaming [38% mass]*).
   * Plain-English Technical Caption: `"Likelihood-intractable inference recovered 2 distinct behavioral regimes from identical past totals—exposing hidden tail risk invisible to scalar OLS."`
 * **Card 1E — Benchmark Superiority Scorecard (3-Row Table):**
-  * Compares `SimKernel Hybrid (GradABM + NPE)` vs. `Naive LLM Agent Swarm` vs. `Static Regression (OLS)` across **Holdout Error (MAPE)**, **10k-Agent Runtime**, and **Compute Cost / Run**.
+  * Compares `kramis Hybrid (GradABM + NPE)` vs. `Naive LLM Agent Swarm` vs. `Static Regression (OLS)` across **Holdout Error (MAPE)**, **10k-Agent Runtime**, and **Compute Cost / Run**.
 
 ---
 
@@ -188,7 +188,7 @@ During a live 3-minute evaluation, the presenter must dismantle two immediate re
 
 ### Screen 3: Emergence & Loopholes (`3. Emergence & Loopholes`)
 
-* **Purpose in Pitch Demo:** Visually prove how SimKernel preserves non-cooperative heterogeneity (defeating LLM consensus collapse) and inspects **Staged Semantic Distillation** traces at the exact moment a loophole emerges.
+* **Purpose in Pitch Demo:** Visually prove how kramis preserves non-cooperative heterogeneity (defeating LLM consensus collapse) and inspects **Staged Semantic Distillation** traces at the exact moment a loophole emerges.
 * **Layout Grid:** Top Filter Ribbon + Split Grid (`58% Left Archetype Heterogeneity Matrix` / `42% Right Trace & Distillation Forensics`).
 
 #### Top Filter Ribbon
@@ -213,7 +213,7 @@ During a live 3-minute evaluation, the presenter must dismantle two immediate re
 
 ### Screen 4: Decision & Audit (`4. Decision & Audit`)
 
-* **Purpose in Pitch Demo:** Translate technical simulation depth into an unmistakable commercial/institutional decision artifact—proving why enterprises pay ₹12L/yr for SimKernel and how it avoids irresponsible "black-box AI" overconfidence.
+* **Purpose in Pitch Demo:** Translate technical simulation depth into an unmistakable commercial/institutional decision artifact—proving why enterprises pay ₹12L/yr for kramis and how it avoids irresponsible "black-box AI" overconfidence.
 * **Layout Grid:** Full-Width Verdict Banner + Comparison Matrix Table + Two-Column Bottom Split (`Sim-to-Real Verification Protocol` / `Immutable DPDP Audit Manifest`).
 
 #### Top Zone: Executive Verdict Banner
@@ -248,7 +248,7 @@ Located permanently in the Top Global Pitch Header Bar. Clicking switches **all 
 #### Flow 1: Historical Backtest & SBI Calibration Proof (`Screen 1`, ~45 sec)
 1. **User Trigger:** Presenter is on Screen 1 (`Scenario A` active). Optionally clicks `BYOD Upload` tab -> clicks `Load Sample Historical Cohort` (shows instant CSV summary + missing informal-debt sensitivity tag). Clicks primary CTA **`Run Blind Historical Calibration`**.
 2. **Simulated Engine Feedback (1.8s sequence):** Button disables into progress pill; inline stepper ticks smoothly through `[1/3] IPF Marginal Synthesis (400ms)` -> `[2/3] GradABM Gradient Sensitivity Pass (700ms)` -> `[3/3] Double-Flow NPE Posterior Convergence (700ms)`.
-3. **Rendered Result:** The Backtest Chart animates in left-to-right showing SimKernel's Cobalt 10th–90th posterior band hugging the Black ground-truth line (`MAPE 4.2%`), visibly outperforming the flat Naive LLM dashed line (`MAPE 21.8%`). Simultaneously, the **Double-Flow NPE Density Curve** renders two crisp posterior peaks, revealing latent promo-gaming risk hidden in past aggregates.
+3. **Rendered Result:** The Backtest Chart animates in left-to-right showing kramis's Cobalt 10th–90th posterior band hugging the Black ground-truth line (`MAPE 4.2%`), visibly outperforming the flat Naive LLM dashed line (`MAPE 21.8%`). Simultaneously, the **Double-Flow NPE Density Curve** renders two crisp posterior peaks, revealing latent promo-gaming risk hidden in past aggregates.
 
 #### Flow 2: Counterfactual Fork at `T=30` & Real-Time Mitigation (`Screen 2`, ~75 sec)
 1. **User Trigger:** Presenter navigates to Screen 2. Clicks **`Simulate 10,000 Agents`** with default `Branch B` active.
@@ -261,7 +261,7 @@ Located permanently in the Top Global Pitch Header Bar. Clicking switches **all 
 #### Flow 3: Loophole Forensics & Audit Manifest Sign-Off (`Screens 3 -> 4`, ~50 sec)
 1. **User Trigger:** Presenter clicks **`[Inspect Loophole ->]`** on the `T=34` shock banner, navigating automatically to **Screen 3** with the Crimson adversarial archetype pre-selected (`Archetype #K-047` in Scenario A, or `Archetype #K-112` in Scenario B).
 2. **Simulated Result & Inspection:** Scatter plot highlights the outlier crimson cluster away from mainstream users (proving zero LLM consensus collapse). Right panel reveals the bounded `XGrammar` JSON delta (`clamped_bounds: [-0.30, +0.30]`) and the `93.4% Tier-2 Distilled Surrogate Parity` badge.
-3. **Executive Closing Trigger:** Presenter clicks **`4. Decision & Audit`** in left rail -> reviews the `REDESIGN REQUIRED` vs. `CONDITIONAL GO` comparison table + `150-User Field Check` warning -> clicks **`Download Run Manifest (.json)`**, downloading a crisp real `.json` file (`simkernel_manifest_scnA.json`) right in the browser while a subtle emerald toast confirms export.
+3. **Executive Closing Trigger:** Presenter clicks **`4. Decision & Audit`** in left rail -> reviews the `REDESIGN REQUIRED` vs. `CONDITIONAL GO` comparison table + `150-User Field Check` warning -> clicks **`Download Run Manifest (.json)`**, downloading a crisp real `.json` file (`kramis_manifest_scnA.json`) right in the browser while a subtle emerald toast confirms export.
 
 ---
 
@@ -275,7 +275,7 @@ Located permanently in the Top Global Pitch Header Bar. Clicking switches **all 
 
 | Model / Engine Variant | Holdout Error (MAPE) | 10k-Agent Runtime | Compute Cost / Run | Conservation Integrity |
 | :--- | :---: | :---: | :---: | :--- |
-| **SimKernel Hybrid (GradABM + NPE)** | **4.2%** | **11 min 40 sec** | **₹112 ($1.35)** | **Exact (`Δ ₹0.000`)** |
+| **kramis Hybrid (GradABM + NPE)** | **4.2%** | **11 min 40 sec** | **₹112 ($1.35)** | **Exact (`Δ ₹0.000`)** |
 | Naive LLM Agent Swarm (Baseline) | 21.8% | 28 hrs 15 min | ₹22,500 ($270.00) | Fails (`+₹1.4 Cr drift`) |
 | Static Regression (OLS Baseline) | 16.4% | 2 sec | ₹0.50 | N/A (No agent ledger) |
 
@@ -330,7 +330,7 @@ Located permanently in the Top Global Pitch Header Bar. Clicking switches **all 
 ### 5.2 Scenario B: Municipal Transit Fare & EV Auto Subsidy Rollout
 
 * **Header Metadata & Calibration Comparison:**
-  * `Holdout MAPE:` **5.1%** (SimKernel) vs. **24.2%** (Naive LLM Swarm) vs. **18.7%** (Static OLS).
+  * `Holdout MAPE:` **5.1%** (kramis) vs. **24.2%** (Naive LLM Swarm) vs. **18.7%** (Static OLS).
   * `Runtime / Cost:` **12 min 10 sec** | **₹118 ($1.42)** | `Conservation Audit: PASS (Driver Subsidy Pool Δ ₹0.000)`.
 
 * **100-Tick Trajectory Checkpoint Array (`Scenario B` — Primary Metric: Peak Congestion Reduction Index [Higher = Better]; Secondary: Low-Income Commuter Regressive Defection %):**

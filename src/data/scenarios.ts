@@ -14,7 +14,7 @@ export const scenarios: Record<ScenarioId, Scenario> = {
     sampleFilename: 'nbfc_credit_q3.parquet',
     posteriorModes: [{ label: 'Genuine Liquidity Need', mass: 62 }, { label: 'Opportunistic Promo Gaming', mass: 38 }],
     benchmarks: [
-      ['SimKernel Hybrid (GradABM + NPE)', '4.2%', '11 min 40 sec', '₹112 ($1.35)', 'Exact (Δ ₹0.000)'],
+      ['kramis Hybrid (GradABM + NPE)', '4.2%', '11 min 40 sec', '₹112 ($1.35)', 'Exact (Δ ₹0.000)'],
       ['Naive LLM Agent Swarm', '21.8%', '28 hrs 15 min', '₹22,500 ($270.00)', 'Fails (+₹1.4 Cr drift)'],
       ['Static Regression (OLS)', '16.4%', '2 sec', '₹0.50', 'N/A (No agent ledger)'],
     ],
@@ -56,7 +56,7 @@ export const scenarios: Record<ScenarioId, Scenario> = {
     sampleFilename: 'urban_commuter_q3.parquet',
     posteriorModes: [{ label: 'Genuine Schedule Constraint', mass: 64 }, { label: 'Opportunistic Cash-Auto Switching', mass: 36 }],
     benchmarks: [
-      ['SimKernel Hybrid (GradABM + NPE)', '5.1%', '12 min 10 sec', '₹118 ($1.42)', 'Exact (Δ ₹0.000)'],
+      ['kramis Hybrid (GradABM + NPE)', '5.1%', '12 min 10 sec', '₹118 ($1.42)', 'Exact (Δ ₹0.000)'],
       ['Naive LLM Agent Swarm', '24.2%', '29 hrs 10 min', '₹23,100 ($277.00)', 'Fails (+₹0.8 Cr subsidy drift)'],
       ['Static Regression (OLS)', '18.7%', '2 sec', '₹0.50', 'N/A (No agent ledger)'],
     ],
@@ -72,10 +72,10 @@ export const scenarios: Record<ScenarioId, Scenario> = {
       [100, 2.8, -9.1, -12.6, -5.8, 16.4, 26.1, 'Mitigated Branch C achieves +16.4 congestion drop cleanly'],
     ],
     archetypes: transitCohorts,
-    trace: { run_id: 'simkernel_demo_scnB', tick: 42, archetype_id: 'K-112', schema_enforced: 'xgrammar_v1_bounded_delta', bounded_parameter_deltas: { unregulated_cash_auto_shift_delta: .29, ev_subsidy_capture_lag: .18 }, clamp_bounds: [-.30, .30], arithmetic_mutation_permitted: false },
+    trace: { run_id: 'kramis_demo_scnB', tick: 42, archetype_id: 'K-112', schema_enforced: 'xgrammar_v1_bounded_delta', bounded_parameter_deltas: { unregulated_cash_auto_shift_delta: .29, ev_subsidy_capture_lag: .18 }, clamp_bounds: [-.30, .30], arithmetic_mutation_permitted: false },
     drivers: transitDrivers,
     verdicts: ['Unmitigated peak surcharge pushes rigid-schedule low-income commuters onto cash autos, increasing congestion by 9.1%.', 'The targeted digital shift-pass and staggered EV credit unlock +16.4% peak relief with ₹3.1 Cr in annual fuel and subsidy efficiency gains.'],
     rows: [['Peak Congestion Reduction (p50)', '+2.8', '−9.1', '+16.4'], ['90% Worst-Case Downside (p10)', '—', '−12.6', '—'], ['Shift-Worker Defection at T=100', '—', '26.1%', '—'], ['Annual Fuel / Subsidy Efficiency Gain', 'Reference', '—', '+₹3.1 Cr']],
-    manifest: { run_id: 'simkernel_demo_scnB', engine_git_sha: '9f4e2a1c', sglang_model_weights_sha: 'qwen3-32b-q4_k_m-8c11', ipf_data_hash: null, world_seed: null, third_party_api_egress: '0_BYTES (DPDP_COMPLIANT)' },
+    manifest: { run_id: 'kramis_demo_scnB', engine_git_sha: '9f4e2a1c', sglang_model_weights_sha: 'qwen3-32b-q4_k_m-8c11', ipf_data_hash: null, world_seed: null, third_party_api_egress: '0_BYTES (DPDP_COMPLIANT)' },
   },
 }
