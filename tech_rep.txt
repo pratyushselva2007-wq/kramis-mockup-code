@@ -1,0 +1,131 @@
+# Frontier R&D & Technical Due Diligence Report: SimKernel
+**Document Classification:** Technical Evaluation Panel & Deep-Tech Grant Dossier  
+**Date:** November 2026 | **Jurisdiction:** India  
+
+| Evaluation Parameter | Project Baseline |
+| :--- | :--- |
+| **Current Prototype Status** | Architecture Complete / Local Vectorized R&D Calibration Scripts (Pre-MVP) |
+| **Target Technical Milestone** | Validated 10k-agent core engine achieving **<15 min** latency, **<₹150/run** COGS, and **$\ge$30% error reduction** over LLM/regression baselines across 10 blind historical holdouts |
+| **Available Team Capacity** | 2 Student Systems/ML Engineers (part-time/sprint) + 1 Faculty Economics/ML Advisor |
+| **Infrastructure / Lab Needs** | Single-node L40S/A100 GPU access (campus lab or cloud credits), anonymized historical intervention datasets |
+
+---
+
+## 1. Technical Executive Summary
+
+**SimKernel** is a hybrid behavioral and economic simulation engine designed to evaluate large-scale human, pricing, and policy interventions across 10,000–100,000+ interacting agents before real-world rollout. Commercial simulation platforms and open-source agent frameworks in 2026 suffer from two structural failures: legacy rule-based simulators cannot capture heterogeneous cognition or natural-language shocks, while pure LLM-agent swarms burn $250+ per run, require 20–40 hours for 10k-agent horizons, violate basic resource conservation math, and lack calibrated uncertainty bounds.
+
+Rather than relying on already-commercialized RAG pipelines, prompt wrappers, or off-the-shelf LLM fine-tuning, **SimKernel** anchors its intellectual property in three unscaled, pre-commercial algorithmic mechanisms:
+1. **Differentiable Discrete-Continuous Behavioral Physics** via Gumbel-Softmax and Sinkhorn-relaxed Agent-Based Models (ABMs) ``.
+2. **Amortized Simulation-Based Inference (SBI)** using sequential **Double-Flow Neural Posterior Estimation (NPE)** to recover multi-modal behavioral parameter posteriors from intractable macro time series ``.
+3. **Surprise-Gated Staged Semantic Distillation** paired with multi-objective **Inverse Generative Social Science (iGSS)** to compress qualitative LLM shock responses into low-compute non-LLM surrogates while preserving tail variance ``.
+
+> **Feasibility Verdict:** By isolating all three experimental R&D modules behind a strict tensorized `PolicyKernel` interface atop proven vectorized storage/serving plumbing, a 2-engineer + faculty-advisor team can rigorously validate engine accuracy within a 6-month grant runway using single-GPU campus lab infrastructure.
+
+---
+
+## 2. Frontier Research Core & Technical Moat
+
+### 2.1 Strict Separation: Baseline Plumbing vs. Unscaled R&D Core
+
+To prevent inflated innovation claims, all commercialized infrastructure components are treated strictly as **commoditized baseline plumbing**:
+
+| Layer | Baseline Plumbing *(Standard Tech — Zero IP Claim)* | Proprietary Unscaled R&D Core *(Innovation & Moat)* |
+| :--- | :--- | :--- |
+| **Data Synthesis** | Iterative Proportional Fitting (IPF) & Gaussian copulas for census marginal alignment | Differentiable demographic transport operators matching empirical micro-moments |
+| **State & Storage** | Apache Arrow columnar tensors, CSR sparse graphs, Zstd-Parquet, DuckDB, Postgres | Copy-on-Write counterfactual tensor branching with exact conservation invariants |
+| **Inference Serving** | Self-hosted open-weight 8B–32B models, SGLang `RadixAttention`, `XGrammar` JSON masks | **Staged Semantic Distillation** & KL-divergence surprise-gated policy routing `` |
+| **Calibration Engine** | Standard Optuna grid search or manual parameter tuning | **Gumbel-Softmax Differentiable ABM Physics** + **Double-Flow NPE (SBI)** `` |
+
+---
+
+### 2.2 Deep-Dive: Unscaled Research-Level Mechanisms
+
+#### Mechanism 1: Differentiable Discrete-Continuous Behavioral Physics (`GradABM` / `LPM`)
+Traditional economic and social ABMs model discrete events—choosing whether to default on a loan, switch payment rails, or clear an auction order—using hard `if/else` branching, making the system non-differentiable. In SimKernel, agent decisions and market-clearing steps are formulated as a **smoothly relaxed computational graph** inspired by MIT's *Large Population Models (AgentTorch)* `` and late-2026 differentiable multi-echelon policy optimization ``.
+
+* **Mathematical Operation:** Discrete agent choices $a_i \in \{1 \dots M\}$ at tick $t$ are relaxed during calibration via temperature-annealed **Gumbel-Softmax** estimators $\tilde{a}_{i,m} = \frac{\exp((\log \pi_{i,m} + g_m)/\tau)}{\sum_j \exp((\log \pi_{i,j} + g_j)/\tau)}$ paired with entropic **Sinkhorn optimal-transport matching** for supply-demand clearing, with a Straight-Through Estimator (STE) enforcing exact integer/cent ledger balance on the forward pass. Backpropagation computes exact parameter sensitivities $\nabla_\theta \mathcal{L}(Y_{\text{sim}}, Y_{\text{obs}})$ across 10,000+ heterogeneous agent policies simultaneously ``.
+* **Why Not Commercialized Yet:** Legacy enterprise engines (AnyLogic, NetLogo) execute on non-differentiable JVM/OOP loops. Meanwhile, funded AI simulators wrap discrete autoregressive LLM token generation where gradients cannot cross external text-API boundaries.
+* **Lab-to-Production Gap Solved:** Academic differentiable ABMs frequently fail financial audits because soft relaxations leak fractional goods/currency ("0.37 loans approved"). SimKernel decouples a **Calibration Graph Mode** ($\tau > 0$ smooth gradient flow) from an **Exact Ledger Inference Mode** ($\tau \to 0$ STE projection + end-of-tick balance assertions).
+* **Concrete Moat:** Enables gradient-based calibration of 10,000+ heterogeneous agent elasticities in **minutes rather than weeks** (50x+ calibration speedup over black-box grid search) while exposing exact policy sensitivity gradients $\partial Y_{\text{macro}} / \partial \text{Policy}_k$.
+
+#### Mechanism 2: Amortized Double-Flow Neural Posterior Estimation (SBI) for Calibration
+Complex socio-economic systems exhibit **equifinality**: multiple distinct behavioral hypotheses (e.g., high risk aversion vs. low institutional trust) can yield identical historical averages, yet diverge violently under a new policy shock. Likelihood functions $p(x|\theta)$ are analytically intractable for multi-agent simulations ``.
+
+* **Mathematical Operation:** Instead of point-fitting a single brittle parameter vector or running $10^5$ prohibitive Approximate Bayesian Computation (ABC) rejections, SimKernel trains a **Double-Flow Neural Posterior Estimator (NPE)** ``—coupling a permutation-invariant summary-statistic encoder $S_\phi(x_{\text{macro}})$ over spatio-temporal trajectories with normalizing flows $q_\psi(\theta \mid S_\phi(x))$ that directly approximate the full multi-modal posterior $p(\theta \mid x_{\text{obs}})$. Sequential rounds concentrate simulation budget strictly in high-posterior regions ``.
+* **Why Not Commercialized Yet:** Until late 2026 (`Double-Flow NPE for ABMs` `` and `Neural SBI Tutorials` ``), SBI suffered severe simulation-call overhead and summary-statistic collapse on noisy human time series, keeping it isolated in astrophysics and computational cognitive-science labs ``.
+* **Lab-to-Production Gap Solved:** Coupling amortized NPE directly to SimKernel's GPU-vectorized rollout worker enables 500-rollout sequential posterior training in under 15 minutes—exposing *bimodal behavioral ambiguities* directly to analysts as actionable uncertainty flags rather than hiding behind false single-number precision.
+* **Concrete Moat:** Produces **mathematically grounded confidence intervals and out-of-sample risk bounds** that prompt-tuned LLM wrappers structurally cannot compute.
+
+#### Mechanism 3: Surprise-Gated Staged Semantic Distillation & iGSS Rule Discovery
+Pure LLM swarms collapse into homogenized consensus and hit 20–40 hour compute bottlenecks. Yet removing semantics entirely blinds the engine to qualitative policy framing (e.g., how rumor narratives alter panic withdrawals).
+
+* **Mathematical Operation:** Drawing on **Staged Semantic Distillation** (Niu, Nov 2026) `` and **Inverse Generative Social Science (iGSS)** ``, SimKernel isolates qualitative LLM reasoning to sparse behavioral archetype exemplars triggered *only* when an environment shock induces out-of-distribution context surprise ($D_{\text{KL}}(P_{\text{shock}} \| P_{\text{baseline}}) > \gamma$). Free-form reasoning traces and induced action distributions are logged as context-action pairs and distilled asynchronously into lightweight **low-compute non-LLM student surrogates** preserving semantic variance embeddings ``, while grammar-constrained evolutionary iGSS searches compact symbolic behavioral rule trees ``.
+* **Why Not Commercialized Yet:** Commercial AI simulators sell API-token-heavy agent loops or static fine-tuned chat personas; staged semantic distillation into non-LLM variance-preserving surrogates only emerged in November 2026 research `` and lacks production escalation routers.
+* **Lab-to-Production Gap Solved:** Enforces a strict **Per-Run Escalation Budget** inside a hard `PolicyKernel` boundary; semantic LLM outputs may only propose bounded parametric deltas (clamped to physical domain bounds) and never mutate balances directly.
+* **Concrete Moat:** Delivers **>95% lower inference COGS** (<₹130 per 10k-agent run vs. ₹22,000+ for raw LLM swarms) while building a compounding, domain-specific library of distilled emerging-market behavioral surrogates.
+
+---
+
+### 2.3 IP, Patent & Trade-Secret Opportunities
+1. **Provisional Patent Candidate A:** *Conservation-Preserving Straight-Through Differentiable Market-Clearing Operators for Hybrid Multi-Agent Economic Simulation.*
+2. **Provisional Patent Candidate B:** *Surprise-Gated Staged Semantic Distillation Controller with Bounded Parametric Action Projection.*
+3. **Core Trade Secrets:** Amortized Double-Flow NPE summary-statistic architectures tuned to noisy emerging-market (cash/UPI-hybrid) time series, plus empirically derived Sim-to-Real calibration residual datasets.
+
+---
+
+## 3. Core Engine Architecture & Mechanics
+
+To preserve clean PDF pagination, the end-to-end execution pipeline is structured across four tightly decoupled stages:
+
+| Pipeline Stage | Runtime Mechanism & Data Structures | Invariant / Failure Handling |
+| :--- | :--- | :--- |
+| **1. Ingestion & World IR** | Accepts structured policy/intervention YAML + BYOD CSV/Parquet (or baseline packs). Performs PII stripping, IPF marginal alignment, and compiles rules into a typed **World IR** + initial **Arrow Tensor State** + **CSR Social/Market Graph**. | Missing covariate profiler runs sensitivity bounds across imputed copulas; flags high-variance missing features before execution. |
+| **2. Dual-Layer Tick Core** | Executes two-phase barrier ticks (`Read T-1` -> `Resolve T`). Phase A dispatches across Tier 1 (vectorized math), Tier 2 (distilled surrogate), and Tier 3 (surprise-gated constrained LLM). Phase B clears markets via Sinkhorn/exact matching. | Deterministic RNG seeded via `hash(seed, branch_id, tick, agent_id)`. End-of-tick balance assertions halt immediately on arithmetic drift (`eps > 1e-6`). |
+| **3. CoW Branching & Calibration** | Writes changed tensor columns as Zstd-compressed **Parquet tick deltas**. Counterfactual forks (`fork at T=k`) share read pointers to parent ticks `0..k`. Calibration loop runs Double-Flow NPE / GradABM sweeps offline against holdout series. | Worker crash recovers byte-identically from tick `T-1` checkpoint. Unbounded Tier-3 escalation auto-trips circuit breaker to Tier 2 at 100% token cap. |
+| **4. Output & Audit Delivery** | Streams macro KPIs via SSE; serves slice-and-dice micro queries via embedded **DuckDB**; packages immutable **Run Manifest** (SHA of engine, weights, data, seed) + Wasserstein/MAPE error bands. | Outputs never emit uncalibrated single-line predictions; UI/CLI displays 10th–90th percentile posterior ensembles. |
+
+---
+
+## 4. Technology Readiness Level (TRL) Progression
+
+| Subsystem | Current TRL | Target TRL *(6 Mo)* | Exact Advancement Benchmarks Required |
+| :--- | :---: | :---: | :--- |
+| **Vectorized Physics & Conservation Core** | **TRL 3** *(Proof-of-concept scripts)* | **TRL 6** *(Prototype demonstrated in relevant environment)* | 10k-agent × 100-tick runs execute in **<15 min**; zero conservation assertion failures across 500 fuzz-tested edge scenarios; byte-identical deterministic replay. |
+| **Differentiable GradABM & Double-Flow NPE Calibration** | **TRL 2** *(Formulated methodology)* | **TRL 4–5** *(Lab/component validation on real datasets)* | Converge calibrated behavioral posteriors on **10 blind historical intervention benchmarks** achieving **$\ge$30% lower error** (MAPE / Wasserstein) than naive LLM & OLS baselines. |
+| **Surprise-Gated Staged Semantic Distillation** | **TRL 2** *(Literature-backed design)* | **TRL 4–5** *(Integrated surrogate routing)* | Distilled Tier-2 surrogate retains **$\ge$90% behavioral variance & tail-shock fidelity** of Tier-3 LLM archetype runs while cutting inference calls **>90%** (<₹150/run COGS). |
+| **Counterfactual Branching API & Audit Manifests** | **TRL 2** *(Schema design)* | **TRL 5–6** *(Pilot-ready beta)* | Zero-egress containerized execution tested with **3–5 external design partners** and **50+ metered sandbox testers** without cross-tenant leakage. |
+
+---
+
+## 5. Justified Tech Stack & Infrastructure Requirements
+
+| Component | Strict Technical Need (For R&D Core) | Rejected Simpler Alternative | Est. Cost & Incubator Leverage |
+| :--- | :--- | :--- | :--- |
+| **PyTorch + JAX / `sbi` Toolkit** | Required for Gumbel-Softmax tensor autograd (`GradABM`) and Double-Flow Normalizing Flows (`NPE`) across $10^4$ agents. | **NumPy / Pure Python `Mesa`:** Lacks GPU autograd and hits Python GIL loop limits above ~5k agents. | **₹0** (OSS) / Runs on **Campus GPU Lab** or single rented L40S. |
+| **Self-Hosted SGLang + Open-Weight 8B–32B (`Qwen`/`Llama`)** | Guarantees weight pinning for deterministic backtests, zero BYOD data egress, and structured decoding via XGrammar for Tier-3 traces. | **OpenAI / Anthropic Public APIs:** Silent weight shifts break reproducibility; per-token costs crush margins; enterprise/gov BYOD data egress violates DPDP compliance. | **~₹15k–₹25k/mo** (spot/serverless GPU) — **Offset 100% by AWS/NVIDIA Cloud Credits + Campus Lab**. |
+| **Arrow / Zstd-Parquet + DuckDB + Postgres** | Stores 36M+ agent-tick trajectories (`100k × 365`) in compressed columnar blobs (~100MB/run) with sub-second SQL analytics. | **Neo4j / MongoDB / Storing ticks in Postgres:** Write amplification and network serialization overhead stall tick loops 50x–100x. | **~₹1,500–₹3,000/mo** (managed Postgres + S3/R2 storage). |
+| **FastAPI + Docker + `Dramatiq`/Redis** | Lightweight async job dispatch with per-run memory `cgroups` preventing noisy-neighbor OOM crashes on pilot runs. | **Kubernetes + Ray + Temporal Day 1:** Unnecessary DevOps tax consuming >40% of a 2-engineer team's bandwidth during TRL 3→5 validation. | **~₹2,000/mo** VPS control plane (or campus VM). |
+
+---
+
+## 6. Tranche-Ready Milestone & Verification Plan
+
+| Tranche & Window | Engineering & Validation Scope | Hard Pass / Fail Quantitative KPIs | Deliverable & Audit Artifact |
+| :--- | :--- | :--- | :--- |
+| **Tranche 1 (Months 1–2): Core Physics & Differentiable Calibration** | Build World IR compiler, CSR graph engine, conservation assertions, and Gumbel-Softmax + Double-Flow NPE calibration script on public historical datasets. | **1.** 10k-agent × 100-tick latency **<15 min**.<br>**2.** **0** balance/conservation invariant violations.<br>**3.** **100%** deterministic seed replay match. | Openly auditable local CLI benchmark suite + unit test log on campus GPU node. |
+| **Tranche 2 (Months 3–4): Blind Backtests & Staged Distillation** | Integrate surprise-gated SGLang escalation + Tier-2 distilled behavioral surrogates; run blind out-of-sample tests across 10 historical shocks (pricing, credit, urban transit). | **1.** Out-of-sample error **$\ge$30% lower** than raw LLM-swarm & OLS regression.<br>**2.** Variable compute COGS **<₹150 ($1.80)/run**.<br>**3.** Tier-2 surrogate preserves **$\ge$90%** tail variance. | Technical Validation Whitepaper scoring blind backtests + surrogate ablation metrics. |
+| **Tranche 3 (Months 5–6): Containerized Pilot & Stress-Test Beta** | Wrap engine in FastAPI/Docker container with immutable Run Manifests, DPDP zero-egress anonymization, and Counterfactual Diff dashboard for campus + partner pilots. | **1.** **50+** metered sandbox users onboarded.<br>**2.** **3–5** external design-partner concierge backtests completed.<br>**3.** **$\ge$2** paid pilot conversions / formal LOIs. | Production container image, DPDP compliance checklist, partner post-pilot validation reports. |
+
+---
+
+## 7. Research Risk & Deterministic Fallback Matrix
+
+> **Engineering Discipline:** No pilot milestone depends solely on an unproven frontier algorithm converging cleanly. Every unscaled R&D component is wrapped behind a swappable `PolicyKernel` / `Calibrator` interface with a proven deterministic fallback.
+
+| High-Risk R&D Bet | Concrete Failure Signature | Deterministic Fallback Architecture | Quantitative Trigger to Switch |
+| :--- | :--- | :--- | :--- |
+| **1. Differentiable Gumbel-Softmax ABM (`GradABM`)** | Vanishing or exploding gradients across discontinuous multi-tier tax brackets, threshold cliffs, or sparse matching markets causing calibration divergence. | **Evolutionary / CMA-ES + Optuna TPE Black-Box Calibration** over the exact vectorized CPU/GPU engine (slower convergence than gradients, zero differentiability requirement). | Trigger if gradient norm variance exceeds bounds or validation loss fails to improve over 50 consecutive backward epochs. |
+| **2. Double-Flow Neural Posterior Estimation (`SBI`)** | Posterior collapse or severe simulation-to-reality misspecification (`D_KL` spike) when BYOD datasets contain fewer than 12 historical observation ticks. | **Sequential Approximate Bayesian Computation (ABC-SMC)** using hand-crafted domain summary moments (mean adoption, Gini dispersion, lag-1 autocorrelation). | Trigger automatically when historical series length $T < 12$ or SBI posterior predictive checks fail 95% coverage criteria. |
+| **3. Surprise-Gated Staged Semantic Distillation** | Distilled non-LLM student surrogate exhibits mode collapse on unseen qualitative policy wording or under-predicts rare adversarial gaming exploits. | **Deterministic Prospect-Theory Logit Rules + Fixed Archetype Heuristic Tables** calibrated via NPE/CMA-ES, routing strictly shock ticks to cached Tier-3 SGLang inference within token caps. | Trigger if Tier-2 surrogate KL-divergence against held-out Tier-3 archetype decisions exceeds **0.15** during Tranche 2 validation. |
+| **4. Multi-Tenant GPU Memory & Compute Spikes** | Burst sandbox user activity starves SGLang VRAM or causes spot-GPU preemption mid-calibration sweep. | **Tick-Checkpointed CPU Vector Fallback** (suspends Tier-3 escalation cleanly to Tier 1/2) with deterministic queue backpressure and per-user escalation token ceilings. | Trigger automatically when SGLang P95 queue wait exceeds **30s** or per-run Tier-3 spend reaches **85%** of hard cap. |

@@ -1,0 +1,358 @@
+# MOCKUP_SPEC.md — SimKernel Clickable Pitch Prototype
+
+**Document Purpose:** Complete Frontend Prototyping & Visual Mockup Specification  
+**Target Artifact:** Single-Page Interactive Web Prototype (Frontend-Only, Zero Backend)  
+**Primary Audience:** College Incubator Selection Committee, Deep-Tech Grant Reviewers, Early Design Partners  
+**Demo Format:** 3-Minute Live Interactive Walkthrough on Auditorium Projector (1280×800 / 1920×1080)  
+
+---
+
+## 1. Mockup Objective & Pitch Narrative
+
+### 1.1 The 3-Minute Pitch Story
+During a live 3-minute evaluation, the presenter must dismantle two immediate reviewer skepticisms: *"Isn't this just a ChatGPT persona wrapper?"* and *"Why would a risk team or ministry trust a simulated output?"* The mockup proves four sequential truths through live interaction:
+
+1. **Historical Grounding Before Prediction (0:00–0:50):** SimKernel does not prompt an AI to guess the future. It aligns population marginals (India-calibrated or Bring-Your-Own-Data) and calibrates behavioral parameters via **Differentiable ABM Physics (GradABM)** and **Double-Flow Neural Posterior Estimation (SBI)** against real historical holdouts—beating naive LLM swarms on error, runtime (11 min vs. 28 hrs), and cost (₹112 vs. ₹22,500).
+2. **Counterfactual Branching & Conservation Integrity (0:50–1:50):** At any tick (`T=30`), the analyst forks parallel counterfactual universes (`Branch B`, `Branch C`) while an automated conservation ledger guarantees zero arithmetic hallucination (`Δ Cash = ₹0.000`).
+3. **Why Spreadsheets Miss Loopholes & How We Beat LLM Compute Walls (1:50–2:35):** SimKernel exposes emergent gaming/arbitrage cohorts at shock points (`T=34` / `T=42`) via **Surprise-Gated Staged Semantic Distillation**—routing 95% of ticks through ultra-fast vectorized math/distilled surrogates while isolating constrained LLM reasoning strictly to shock archetypes.
+4. **Actionable, Compliant Decision Deliverable (2:35–3:00):** Outputs an audit-ready **Go / Redesign Verdict**, quantifies crores of leakage avoided, warns where real-world human micro-validation is mandatory (preventing synthetic echo chambers), and seals an immutable **DPDP-Compliant Run Manifest**.
+
+### 1.2 Explicit Simulation Boundary (Strict Rules for Builder Agent)
+
+> **CRITICAL BOUNDARY:** Do **NOT** build, import, or wire up any real backend server, database, authentication service, WebSocket server, Python engine, or external LLM API keys (`OpenAI`, `Anthropic`, `SGLang`, etc.). Everything runs 100% deterministically in local client-side React/JS state using pre-computed datasets, mathematical interpolation, and timed UI state transitions.
+
+| Capability | Status in Mockup | Implementation Rule for Builder Agent |
+| :--- | :--- | :--- |
+| **Calibration & Simulation Runs** | **Simulated Client-Side** | Clicking `Run Calibration` or `Simulate 10,000 Agents` triggers a realistic 1.8s–2.8s multi-stage progress sequence (`IPF Alignment` -> `GradABM Gradients` -> `Double-Flow NPE` -> `Tick Replay`), updating charts smoothly tick-by-tick using hardcoded arrays. |
+| **Counterfactual Forking (`T=30`)** | **Interactive Local State** | Clicking `Fork at T=30` or toggling policy sliders (`Cashback Cap`, `Cooldown Window`, `Peak Surcharge`, `Driver Credit`) swaps or interpolates between pre-defined Branch B / Branch C datasets and dynamically recalculates summary deltas cleanly. |
+| **BYOD CSV Upload** | **Simulated File Intake** | Clicking or dropping any file onto the BYOD dropzone (or clicking `Load Sample NBFC Cohort CSV`) parses a mocked 4-row preview instantly and updates the missing-covariate sensitivity flag. |
+| **3-Tier Cognitive Router & SGLang Trace** | **Pre-Canned Visual Telemetry** | Displays exact hardcoded Tier 1 / Tier 2 / Tier 3 proportions animating during playback and opens real structured XGrammar JSON parameter-delta payloads on click. |
+| **PDF / JSON Manifest Export** | **Client-Side Trigger** | Clicking `Export Run Manifest (.json)` triggers a real browser download of the hardcoded JSON manifest object (or opens a clean formatted modal preview with a working `Copy SHA` clipboard button). |
+
+---
+
+## 2. Derived Design System & Visual Parameters
+
+### 2.1 Visual Direction & Aesthetic Tone
+* **Aesthetic Direction:** **Precision Quantitative Wind Tunnel** — modeled after high-credibility scientific instruments (Observable Notebooks, Bloomberg Light-Slate Analytics, and Stripe Sigma) rather than dark-neon "AI wrapper" aesthetics.
+* **Projector Readiness:** Uses a crisp **Alabaster Daylight Canvas** paired with **Deep Slate Structural Chrome** so hairline dividers, uncertainty bands, and tabular numbers remain razor-sharp on bright college auditorium projectors without eye fatigue or washout.
+* **Anti-Gimmick Rule:** Strictly **NO** cartoon agent avatars, **NO** sci-fi glowing brains, **NO** floating 3D city globes, and **NO** purple-pink AI gradients. Authority comes from dense, legible, structured clarity.
+
+### 2.2 Exact Color System
+
+| Semantic Role | Token Name | Hex / RGBA Value | Usage Rules |
+| :--- | :--- | :--- | :--- |
+| **Primary Canvas** | `--bg-canvas` | `#F4F6F9` | Global workspace background behind cards and charts. |
+| **Elevated Surface** | `--bg-surface` | `#FFFFFF` | Primary panel cards, chart containers, inspector drawers, tables. |
+| **Subtle Recessed Surface** | `--bg-subtle` | `#EEF2F6` | Nested code/JSON blocks, inactive tab wells, table header rows. |
+| **Structural Header / Rail** | `--bg-chrome` | `#0F172A` | Top 52px persistent pitch bar and slim 220px left navigation rail. |
+| **Hairline Border** | `--border-default` | `#CBD5E1` | 1px solid borders on all cards, inputs, and table separators (no heavy shadows). |
+| **Chrome Border** | `--border-dark` | `#1E293B` | Subtle dividers inside the dark `#0F172A` navigation chrome. |
+| **Primary Text** | `--text-primary` | `#0F172A` | Headings, metric figures, table body text, active labels. |
+| **Secondary Text** | `--text-secondary` | `#475569` | Axis labels, subtitles, descriptive helper text, metadata tags. |
+| **Muted / Disabled Text** | `--text-muted` | `#94A3B8` | Inactive placeholders, secondary timestamps, subtle chrome text. |
+| **Primary Action / Branch A** | `--accent-cobalt` | `#2563EB` | Primary CTA buttons, active focus rings, **Branch A (Baseline)** chart stroke. |
+| **Branch A Confidence Wash** | `--wash-cobalt` | `rgba(37, 99, 235, 0.14)` | 10th–90th percentile shaded posterior uncertainty band for Branch A. |
+| **Counterfactual / Branch B** | `--accent-amber` | `#D97706` | **Branch B (Unmitigated Intervention)** chart stroke, counterfactual fork badge. |
+| **Branch B Confidence Wash** | `--wash-amber` | `rgba(217, 119, 6, 0.14)` | 10th–90th percentile shaded posterior uncertainty band for Branch B. |
+| **Verified / Mitigated Branch C** | `--status-emerald` | `#059669` | Conservation `PASS` badges, **Branch C (Mitigated)** stroke, cost savings delta. |
+| **Emergent Risk / Alert** | `--status-crimson` | `#DC2626` | Shock pins (`T=34`), gaming/arbitrage cluster dots, `REDESIGN REQUIRED` verdict. |
+| **Tier-3 Escalation Accent** | `--accent-teal` | `#0D9488` | Tier-3 SGLang escalation segments and distilled surrogate parity badges. |
+
+### 2.3 Typography Specification
+
+* **Primary Sans-Serif (UI, Headings, Labels):** `'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif`
+* **Monospace / Quantitative Data:** `'JetBrains Mono', 'Fira Code', ui-monospace, monospace`
+* **Mandatory Numeric Rule:** Apply `font-variant-numeric: tabular-nums` to **all** KPI numbers, currency figures (`₹`, `$`), percentages, tick counters, and table cells so numbers align vertically and never jitter during live tick animation.
+
+| Text Style | Font Family | Size / Line-Height | Weight | Tracking & Case |
+| :--- | :--- | :--- | :--- | :--- |
+| **Screen Title (`H1`)** | Inter | `20px / 28px` | `600` (SemiBold) | `-0.02em`, Title Case |
+| **Panel / Card Heading (`H2`)** | Inter | `14px / 20px` | `600` (SemiBold) | `-0.01em`, Title Case |
+| **Section Eyebrow (`H3`)** | Inter | `11px / 16px` | `700` (Bold) | `+0.06em`, Uppercase (`#475569`) |
+| **Body & Inspector Copy** | Inter | `13px / 20px` | `400` (Regular) | `0em` |
+| **UI Button / Control Label** | Inter | `12px / 16px` | `500` (Medium) | `0em` |
+| **Hero KPI Metric** | JetBrains Mono | `24px / 30px` | `700` (Bold) | `-0.02em`, Tabular |
+| **Inline Telemetry / SHA / JSON** | JetBrains Mono | `11.5px / 17px` | `500` (Medium) | `0em`, Tabular |
+
+### 2.4 Layout, Spacing & Surface Rules
+* **Shell Layout Model:** Fixed **52px Top Global Bar** (`#0F172A`) + Fixed **216px Left Navigation Rail** (`#0F172A`) + Fluid **Main Workspace Canvas** (`#F4F6F9`, `padding: 20px`, `max-width: 1600px` centered grid).
+* **Grid & Density:** 12-column CSS Grid with `16px` gutters (`gap: 16px`). High quantitative density balanced by `16px–20px` internal card padding so zero text feels cramped on 1280×800 screens.
+* **Corner Radius:** Sharp technical precision — `6px` on primary cards and modals, `4px` on buttons, inputs, and badges, `9999px` only on small status indicator dots and compact pill tags.
+* **Elevation & Borders:** Flat, border-defined hierarchy (`1px solid #CBD5E1` on `#FFFFFF` surfaces). Reserve subtle shadow (`0 4px 12px rgba(15, 23, 42, 0.08)`) exclusively for floating tooltips, dropdowns, and audit export modals.
+
+### 2.5 Component & Interaction Style
+* **Buttons:**
+  * *Primary (`#2563EB` bg, `#FFFFFF` text):* `height: 34px`, `padding: 0 14px`, hover darkens to `#1D4ED8`, active scales `0.98`.
+  * *Secondary (`#FFFFFF` bg, `1px solid #CBD5E1`, `#0F172A` text):* Hover shifts background to `#F8FAFC` and border to `#94A3B8`.
+  * *Danger / Intervention Action (`#FEF2F2` bg, `1px solid #FCA5A5`, `#DC2626` text).*
+* **Inputs & Sliders:** Crisp `1px solid #CBD5E1` numeric steppers and clean range sliders with live inline monospace badge readout (`3.0%`, `₹200 cap`) updating immediately on drag.
+* **Status Badges:** Compact `20px`-tall tinted pills (`11px` SemiBold uppercase or monospace):
+  * Verified / Conservation Pass: `#ECFDF5` bg, `#065F46` text, `1px solid #A7F3D0`
+  * Warning / Shock Escalation: `#FEF2F2` bg, `#991B1B` text, `1px solid #FECACA`
+  * Experimental R&D Tag: `#F0FDFA` bg, `#115E59` text, `1px solid #99F6E4`
+* **Simulated Loading & Transition States:** Never show empty blank spinners. When simulating calibration or tick runs, show a crisp **Multi-Stage Engine Pipeline Progress Strip** (`[✓] IPF Synthesis 10k nodes -> [✓] GradABM Calibration -> [●] Tick 64/100 (Tier-3 SGLang Shock @ T=34)`) alongside smoothly advancing chart lines.
+
+---
+
+## 3. Information Architecture & Screen-by-Screen Blueprint
+
+### Persistent Global Workspace Shell (Present on All 4 Screens)
+
+* **Top Pitch Header Bar (`52px` height, `#0F172A`):**
+  * *Left:* Brand Mark (`SimKernel` monospace badge + `v0.4-R&D` pill) + Vertical Divider + **Demo Scenario Switcher Segmented Control**:
+    * Option 1 (Active Default): `Scenario A: Fintech UPI Credit & Cashback`
+    * Option 2: `Scenario B: Municipal Transit & EV Subsidy`
+  * *Center-Right Live Engine Telemetry Pills:*
+    * `Agents: 10,000`
+    * `Horizon: 100 Ticks`
+    * `Est. Run COGS: ₹112 ($1.35)` *(with subtle emerald tag: `-99.4% vs LLM Swarm`)*
+  * *Far Right:* `Reset Demo State` ghost button + `Prototype Mode (Simulated Client)` muted status pill (transparently honest for technical faculty).
+
+* **Left Navigation Rail (`216px` width, `#0F172A`):**
+  * **Section Label:** `WORKFLOW PIPELINE`
+  * **Nav Item 1:** `1. World & Calibration` *(Badge: `SBI + GradABM`)*
+  * **Nav Item 2:** `2. Counterfactual Lab` *(Badge: `Fork @ T=30`)*
+  * **Nav Item 3:** `3. Emergence & Loopholes` *(Badge: `Distilled Tier-3`)*
+  * **Nav Item 4:** `4. Decision & Audit` *(Badge: `DPDP Seal`)*
+  * **Bottom Fixed Card inside Rail:** Compact **Core Invariant Monitor** widget showing:
+    * `Ledger Conservation:` `PASS (Δ ₹0.00)` (Emerald dot)
+    * `Calibration Baseline:` `MAPE 4.2% (Calibrated)`
+    * `Third-Party API Egress:` `0 Bytes (Self-Hosted)`
+
+---
+
+### Screen 1: World & Calibration (`1. World & Calibration`)
+
+* **Purpose in Pitch Demo:** Prove within the first 50 seconds that SimKernel ingests structured real/synthetic emerging-market populations and rigorously calibrates behavioral parameters against blind historical outcomes before running forward simulations.
+* **Layout Grid:** Two-column asymmetric grid (`42% Left Intake & Constraints` / `58% Right Calibration & Posterior Proof`).
+
+#### Left Zone: Population Synthesis & World IR Constraints
+* **Card 1A — Data Source & IPF Synthesis Mode:**
+  * Two-tab toggle: `India Baseline Population Pack` (default active) | `BYOD Upload (Zero-Egress IPF)`
+  * *If BYOD tab clicked:* Interactive drag-and-drop zone labeled `Drop Anonymized CSV / Parquet (PII Auto-Stripped via IPF)` + quick-click sample button `Load Sample Historical Cohort (nb_cohort_q3.parquet)`. Shows parsed preview summary + Amber warning chip: `Covariate Check: 14% missing informal-debt ratio -> Sensitivity bounds auto-expanded`.
+  * *Population Marginals Summary Table (4 compact rows):* Shows key India-specific structural slices (e.g., `UPI + Cash Hybrid Usage`, `WhatsApp Peer Cluster Density`, `Informal Credit Access`, `Sub-Cohort Count: 10,000 Nodes`).
+* **Card 1B — Typed Intervention Spec (Not a Chat Prompt):**
+  * Explicit structured form displaying the active scenario's compiled World IR parameters (read-only/editable sliders synced with Screen 2) + badge: `Compiled World IR: Hard Ledger Physics Enforced`.
+  * Primary Action Button: `Run Blind Historical Calibration (GradABM + SBI)`
+
+#### Right Zone: Unscaled R&D Spotlight — Historical Backtest & Posterior Ambiguity
+* **Card 1C — Blind Historical Holdout Backtest Chart:**
+  * Line + Shaded Area Chart (`Holdout Period: Weeks 1–16`).
+  * Plots three curves: **Actual Real-World Ground Truth** (Solid Charcoal `#0F172A`), **SimKernel Calibrated Median + 10th–90th Band** (Cobalt `#2563EB` + wash), and **Naive LLM Swarm Baseline** (Dashed Gray `#94A3B8` visibly under-predicting volatility/drift).
+* **Card 1D — Double-Flow NPE Posterior Density Plot (Unscaled R&D Spotlight):**
+  * *R&D Callout Badge:* `R&D Core: Double-Flow NPE (SBI)`
+  * Interactive 1D/2D density plot showing **Bimodal Posterior Recovery** over behavioral parameters (e.g., *Mode 1: Genuine Liquidity Need [62% mass]* vs. *Mode 2: Opportunistic Promo Gaming [38% mass]*).
+  * Plain-English Technical Caption: `"Likelihood-intractable inference recovered 2 distinct behavioral regimes from identical past totals—exposing hidden tail risk invisible to scalar OLS."`
+* **Card 1E — Benchmark Superiority Scorecard (3-Row Table):**
+  * Compares `SimKernel Hybrid (GradABM + NPE)` vs. `Naive LLM Agent Swarm` vs. `Static Regression (OLS)` across **Holdout Error (MAPE)**, **10k-Agent Runtime**, and **Compute Cost / Run**.
+
+---
+
+### Screen 2: Counterfactual Lab (`2. Counterfactual Lab` — Hero Pitch Screen)
+
+* **Purpose in Pitch Demo:** Demonstrate the real-time execution engine, Git-like world branching (`fork at T=30`), 3-Tier Cognitive Router efficiency, and how an apparently profitable policy collapses due to second-order emergence unless mitigated.
+* **Layout Grid:** Top Simulation Control Strip + Split Canvas (`66% Left Trajectory & Branching Workspace` / `34% Right Cognitive Telemetry & Sensitivity Rail`).
+
+#### Top Control Strip (`#FFFFFF` Card)
+* **Interactive Policy & Mitigation Controls (Scenario-Dependent):**
+  * *Scenario A Controls:* `Branch B: Instant Cashback Rate` (`3.0%`), `Mitigation Toggle (Branch C):` `[ ] Add Velocity Cap + Trust-Graph Throttle (Max ₹200/wk)`
+  * *Scenario B Controls:* `Branch B: Peak Bus Surcharge` (`+₹15`), `Mitigation Toggle (Branch C):` `[ ] Add Targeted Shift-Worker Pass + Staggered EV Credit`
+* **Action Buttons:** `Simulate 10,000 Agents` (Primary Cobalt) | `Fork Counterfactual @ T=30` (Secondary) | Tick Scrubber Slider (`T=0` to `T=100`).
+* **Live Monospace Telemetry Strip:** `Tick: 100 / 100` | `Equiv Wall Time: 11m 40s` | `Run Cost: ₹112` | `Conservation Audit: Δ ₹0.000 PASS`.
+
+#### Left Zone: Dual-Branch Counterfactual Trajectory Chart
+* **Card 2A — Primary Outcome & Net Impact Trajectory:**
+  * Header with Metric Tabs: `Primary Economic Metric` (e.g., *Cumulative Net Margin ₹ Cr* / *Peak Transit Congestion Index*) | `Adoption / Volume Metric` | `Exploitation / Harm Metric`.
+  * Interactive Multi-Branch Line Chart (`T=0` to `T=100`):
+    * **Branch A (Status Quo):** Solid Cobalt (`#2563EB`) from `T=0..100`.
+    * **Fork Line at `T=30`:** Vertical dashed divider labeled `World Fork @ T=30 (Copy-on-Write Parquet Delta)`.
+    * **Branch B (Unmitigated Intervention):** Amber (`#D97706`) with shaded confidence band (`wash-amber`), diverging sharply downward after a Crimson **Shock Pin** at `T=34` (Scenario A) or `T=42` (Scenario B).
+    * **Branch C (Mitigated Intervention — appears when Mitigation Toggle is checked):** Emerald (`#059669`), cleanly recovering trajectory above Branch A.
+  * **Clickable Shock Event Callout Banner (Directly under chart when `T >= 34/42`):**
+    * Crimson border pill: `SHOCK DETECTED @ T=34 [Click to Inspect Loophole ->]`: *"Tier-3 SGLang Escalation triggered across 2 semi-urban peer clusters: Circular self-merchant cashback farming detected (+11.4% parasitic volume)."*
+
+#### Right Zone: R&D Telemetry & Sensitivity Rail
+* **Card 2B — 3-Tier Cognitive Router Live Breakdown (Unscaled R&D Spotlight):**
+  * Horizontal stacked bar + exact percentage table:
+    * `Tier 1: Vectorized Tensor Math` — **94.8%** (`948,000 ticks` | `₹1.20` | `8.2s`)
+    * `Tier 2: Distilled Behavioral Surrogate` — **4.7%** (`47,000 ticks` | `₹3.80` | `3.1s`)
+    * `Tier 3: Surprise-Gated SGLang (XGrammar)` — **0.5%** (`5,000 archetype calls` | `₹107.00` | `11m 28s`)
+  * Token Budget Guardrail Meter: `Escalation Budget Used: 68% / 100% Cap (Margin Protected)`.
+* **Card 2C — Hard Conservation & Invariant Ledger Check:**
+  * Three clean monospace assertions with Emerald `PASS` badges (`Total Mint + Transfers == Ending Liquidity`, `Zero Negative Balances`, `Seed Hash Reproducibility: 100%`).
+* **Card 2D — Sensitivity Tornado Chart (GradABM Derivatives):**
+  * Horizontal bar ranking top 4 drivers of outcome variance (e.g., *WhatsApp Peer Ring Density: 41%*, *Informal Merchant Collusion Propensity: 33%*, *Credit Liquidity Buffer: 18%*, *Missing BYOD Income Variance: 8%*).
+
+---
+
+### Screen 3: Emergence & Loopholes (`3. Emergence & Loopholes`)
+
+* **Purpose in Pitch Demo:** Visually prove how SimKernel preserves non-cooperative heterogeneity (defeating LLM consensus collapse) and inspects **Staged Semantic Distillation** traces at the exact moment a loophole emerges.
+* **Layout Grid:** Top Filter Ribbon + Split Grid (`58% Left Archetype Heterogeneity Matrix` / `42% Right Trace & Distillation Forensics`).
+
+#### Top Filter Ribbon
+* Filter Chips: `All Archetypes (K=180)` | `Tier-3 Shock Escalated (9)` | `Crimson Anomaly: Gaming / Defection Cohort` | Search by archetype tag.
+
+#### Left Zone: Archetype Heterogeneity & Non-Consensus Matrix
+* **Card 3A — Behavioral Archetype Scatter Plot (`10,000 Agents Clustered into K=180 Archetypes`):**
+  * *X-Axis:* `Price / Fee Elasticity (0.0 – 1.0)`
+  * *Y-Axis:* `Peer Social Contagion Weight (0.0 – 1.0)`
+  * *Bubble Styling:* Sized by subgroup economic volume. Normal routine cohorts rendered in Cobalt/Slate (`#2563EB` / `#64748B`); **Adversarial / Loophole Exploiter Clusters** highlighted distinctly in Crimson Coral (`#DC2626`) with subtle pulse ring on the currently selected cluster.
+  * *Bottom Legend Note:* `"Variance Preservation Check: Gini Dispersion = 0.41 (Healthy Heterogeneity — Zero LLM Consensus Collapse)"`.
+
+#### Right Zone: Unscaled R&D Spotlight — Bounded JSON Shock & Distillation Inspector
+* **Card 3B — Selected Archetype Forensic Profile:**
+  * Displays selected cluster name (e.g., `Archetype #K-047: Tier-2 Semi-Urban Youth Peer Ring | n = 640 Agents`), baseline balances, and behavioral shifts from `T=30` to `T=60`.
+* **Card 3C — Tier-3 Constrained XGrammar Output (`Tick T=34`):**
+  * Clean monospace recessed panel (`#EEF2F6`) displaying the exact **strictly bounded JSON parameter delta** emitted by the escalated archetype (explicitly showing zero arithmetic generation—only bounded parameter shifts like `"promo_gaming_propensity_delta": +0.28`, `"clamped_bounds": [-0.30, +0.30]`, `"schema_valid": true`).
+* **Card 3D — Staged Semantic Distillation Fidelity Card:**
+  * Shows side-by-side comparison badge: `Tier-2 Student Surrogate Parity: 93.4% Tail Fidelity` | `KL Divergence vs. Tier-3 Teacher: 0.062 (Below 0.15 Threshold)` | `Cost Savings on Ticks 35–100: 99.1%`.
+
+---
+
+### Screen 4: Decision & Audit (`4. Decision & Audit`)
+
+* **Purpose in Pitch Demo:** Translate technical simulation depth into an unmistakable commercial/institutional decision artifact—proving why enterprises pay ₹12L/yr for SimKernel and how it avoids irresponsible "black-box AI" overconfidence.
+* **Layout Grid:** Full-Width Verdict Banner + Comparison Matrix Table + Two-Column Bottom Split (`Sim-to-Real Verification Protocol` / `Immutable DPDP Audit Manifest`).
+
+#### Top Zone: Executive Verdict Banner
+* **Card 4A — Dynamic Decision Banner (Updates based on whether Branch C Mitigation is enabled):**
+  * *If Branch B Unmitigated:* Crimson Accent Banner — **`VERDICT: REDESIGN REQUIRED — High-Confidence Second-Order Leakage Detected`** with 1-sentence financial/policy summary (e.g., *"Projected ₹4.82 Cr annualized promo exploitation turns unit economics negative by Tick 75; apply Branch C Velocity Cap before pilot rollout."*).
+  * *If Branch C Mitigated:* Emerald Accent Banner — **`VERDICT: CONDITIONAL GO — Mitigated Policy Preserves Margin & Inclusion`** (*"Velocity cap reduces arbitrage leakage by 86% while retaining 91% genuine merchant adoption."*).
+
+#### Middle Zone: Counterfactual Decision Comparison Table
+* **Card 4B — Branch A vs. Branch B vs. Branch C Scorecard:**
+  * Compact 4-column table comparing key decision KPIs, **90% Worst-Case Downside (p10)**, **Projected Leakage / Unintended Harm**, and **Net ROI / Welfare Delta**.
+
+#### Bottom Zone: Trust Guardrails & Compliance Export
+* **Card 4C (Left) — Mandatory Sim-to-Real Verification Checklist:**
+  * Explicitly flags low-confidence empirical zones where the synthetic model warns against blind deployment (preventing the Synthetic Epistemic Bubble):
+    * `[!] Epistemic Warning (Confidence: 64%): Informal cash-lending reaction among Rural Ultra-Low-Income decile lacks longitudinal ground truth.`
+    * `Recommended Micro-Validation Action: Execute 150-user targeted field phone check (est. ₹35k / 4 days) before statewide/national launch.`
+* **Card 4D (Right) — Immutable Cryptographic Run Manifest & DPDP Seal:**
+  * Clean monospace manifest block showing `run_id`, `engine_git_sha`, `sglang_model_weights_sha`, `ipf_data_hash`, `world_seed`, `third_party_api_egress: 0_BYTES (DPDP_COMPLIANT)`.
+  * Working Export Buttons: `Download Run Manifest (.json)` (triggers real browser JSON download) + `Copy Audit SHA` (shows `Copied!` toast).
+
+---
+
+## 4. Interactive Demo Flows & Simulated Engine Mechanics
+
+### 4.1 One-Click Demo Scenario Switcher
+Located permanently in the Top Global Pitch Header Bar. Clicking switches **all 4 screens immediately** (and resets tick playback cleanly to ready state):
+1. **`Scenario A: Fintech UPI Credit & Cashback` (Default):** Target buyer = Indian NBFC / Digital Lending Product & Risk Team testing a zero-fee ₹10k instant credit line + 3% merchant cashback across 10,000 Tier-2/Tier-3 users.
+2. **`Scenario B: Municipal Transit & EV Subsidy` (1-Click Switch):** Target buyer = State Urban Mobility Department testing a +₹15 peak bus surcharge paired with ₹15,000 EV auto-rickshaw fleet credits across 10,000 commuters & informal drivers.
+
+### 4.2 Interactive Walkthroughs
+
+#### Flow 1: Historical Backtest & SBI Calibration Proof (`Screen 1`, ~45 sec)
+1. **User Trigger:** Presenter is on Screen 1 (`Scenario A` active). Optionally clicks `BYOD Upload` tab -> clicks `Load Sample Historical Cohort` (shows instant CSV summary + missing informal-debt sensitivity tag). Clicks primary CTA **`Run Blind Historical Calibration`**.
+2. **Simulated Engine Feedback (1.8s sequence):** Button disables into progress pill; inline stepper ticks smoothly through `[1/3] IPF Marginal Synthesis (400ms)` -> `[2/3] GradABM Gradient Sensitivity Pass (700ms)` -> `[3/3] Double-Flow NPE Posterior Convergence (700ms)`.
+3. **Rendered Result:** The Backtest Chart animates in left-to-right showing SimKernel's Cobalt 10th–90th posterior band hugging the Black ground-truth line (`MAPE 4.2%`), visibly outperforming the flat Naive LLM dashed line (`MAPE 21.8%`). Simultaneously, the **Double-Flow NPE Density Curve** renders two crisp posterior peaks, revealing latent promo-gaming risk hidden in past aggregates.
+
+#### Flow 2: Counterfactual Fork at `T=30` & Real-Time Mitigation (`Screen 2`, ~75 sec)
+1. **User Trigger:** Presenter navigates to Screen 2. Clicks **`Simulate 10,000 Agents`** with default `Branch B` active.
+2. **Simulated Engine Feedback (2.4s animated replay):** Tick counter counts briskly `T=0 -> T=30 -> T=34 -> T=100`.
+   * At `T=0..30`, Branch A and Branch B overlap cleanly.
+   * At `T=30`, a vertical `FORK` marker locks in and Branch B diverges upward initially on GMV hype.
+   * At `T=34` (Scenario A) / `T=42` (Scenario B), a subtle audio-free **Crimson Shock Pulse** flashes on the chart pin, the `3-Tier Router` indicator briefly lights up `Tier-3 SGLang Escalation (0.5%)`, and Branch B’s net-margin trajectory bends sharply downward into negative territory by `T=75`. Conservation badge remains steady `PASS: Δ ₹0.000`.
+3. **Interactive Mitigation Action:** Presenter checks **`[✓] Apply Branch C Mitigation`** (Velocity Cap + Trust-Graph Throttle for Scenario A, or Targeted Shift-Worker Pass for Scenario B) and clicks `Update Branch C` (instant 600ms CoW fork animation from `T=30`). An Emerald **Branch C** line smoothly plots recovery above baseline, and the shock alert updates to show `86% Arbitrage Blocked`.
+
+#### Flow 3: Loophole Forensics & Audit Manifest Sign-Off (`Screens 3 -> 4`, ~50 sec)
+1. **User Trigger:** Presenter clicks **`[Inspect Loophole ->]`** on the `T=34` shock banner, navigating automatically to **Screen 3** with the Crimson adversarial archetype pre-selected (`Archetype #K-047` in Scenario A, or `Archetype #K-112` in Scenario B).
+2. **Simulated Result & Inspection:** Scatter plot highlights the outlier crimson cluster away from mainstream users (proving zero LLM consensus collapse). Right panel reveals the bounded `XGrammar` JSON delta (`clamped_bounds: [-0.30, +0.30]`) and the `93.4% Tier-2 Distilled Surrogate Parity` badge.
+3. **Executive Closing Trigger:** Presenter clicks **`4. Decision & Audit`** in left rail -> reviews the `REDESIGN REQUIRED` vs. `CONDITIONAL GO` comparison table + `150-User Field Check` warning -> clicks **`Download Run Manifest (.json)`**, downloading a crisp real `.json` file (`simkernel_manifest_scnA.json`) right in the browser while a subtle emerald toast confirms export.
+
+---
+
+## 5. Hardcoded Realistic Mock Data Pack
+
+*Builder Agent Note: Embed the structured tables and indented data blocks below directly into local JS/TS constants. Do not mutate arithmetic totals manually without preserving consistency across KPIs.*
+
+### 5.1 Scenario A: Fintech UPI Credit-Line & Cashback Stress-Test
+
+* **Header Metadata & Calibration Comparison:**
+
+| Model / Engine Variant | Holdout Error (MAPE) | 10k-Agent Runtime | Compute Cost / Run | Conservation Integrity |
+| :--- | :---: | :---: | :---: | :--- |
+| **SimKernel Hybrid (GradABM + NPE)** | **4.2%** | **11 min 40 sec** | **₹112 ($1.35)** | **Exact (`Δ ₹0.000`)** |
+| Naive LLM Agent Swarm (Baseline) | 21.8% | 28 hrs 15 min | ₹22,500 ($270.00) | Fails (`+₹1.4 Cr drift`) |
+| Static Regression (OLS Baseline) | 16.4% | 2 sec | ₹0.50 | N/A (No agent ledger) |
+
+* **100-Tick Trajectory Checkpoint Array (`Scenario A` — Primary Metric: Cumulative Net Margin in ₹ Crore; Secondary: Arbitrage/Leakage %):**
+
+| Tick | Branch A (Status Quo ₹Cr) | Branch B Unmitigated (p50 ₹Cr) | Branch B [p10, p90] | Branch C Mitigated (p50 ₹Cr) | Branch B Gaming Leakage % | Event Note |
+| :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| `T=0` | `0.00` | `0.00` | `[0.00, 0.00]` | `0.00` | `0.4%` | Baseline IPF Population Init |
+| `T=15` | `1.10` | `1.10` | `[1.02, 1.18]` | `1.10` | `0.5%` | Pre-fork shared historical trend |
+| `T=30` | `2.25` | `2.25` | `[2.08, 2.42]` | `2.25` | `0.6%` | **CoW Fork Point (`T=30`)** |
+| `T=34` | `2.58` | `2.94` | `[2.65, 3.22]` | `2.72` | `4.8%` | **Shock @ T=34: WhatsApp Peer Circular-Promo Surge** |
+| `T=50` | `3.85` | `1.92` | `[0.95, 2.74]` | `4.45` | `9.2%` | Self-merchant collusion cascades across Tier-2 towns |
+| `T=75` | `5.60` | `-0.85` | `[-2.40, 0.55]` | `6.85` | `11.4%` | Unmitigated cashback burn flips cumulative margin negative |
+| `T=100` | `7.40` | `-2.60` | `[-4.82, -0.70]` | `9.55` | `12.1%` | **Net Gap: -₹4.82 Cr downside vs. +₹9.55 Cr mitigated** |
+
+* **Sample Screen 3 Archetype Clusters (`Scenario A` — Subset of `K=180`):**
+
+| Archetype ID | Label & Stratum (`n` Agents) | Price Elasticity | Social Contagion | Cohort Status | Tier-2 Surrogate Parity |
+| :--- | :--- | :---: | :---: | :--- | :---: |
+| `K-012` | Salaried Metro UPI Regulars (`1,840`) | `0.32` | `0.24` | Routine (Tier 1/2) | `96.1%` |
+| `K-047` | **Tier-2 Semi-Urban Youth Peer Ring (`640`)** | **`0.89`** | **`0.91`** | **CRIMSON SHOCK (Tier 3)** | **`93.4%`** |
+| `K-088` | Kirana Micro-Merchants Cash-Hybrid (`1,420`) | `0.64` | `0.58` | Moderate Arbitrage Risk | `94.2%` |
+| `K-103` | Informal Credit-Constrained Gig Workers (`1,190`) | `0.81` | `0.47` | High Liquidity Churn | `91.8%` |
+| `K-149` | **Collusive Shell-QR Micro-Brokers (`310`)** | **`0.94`** | **`0.86`** | **CRIMSON SHOCK (Tier 3)** | **`92.7%`** |
+
+* **Bounded `XGrammar` Tier-3 JSON Trace (`Scenario A`, `Archetype K-047`, `Tick T=34`):**
+
+    {
+      "run_id": "sim_in_upi_20261126_094",
+      "tick": 34,
+      "archetype_id": "K-047",
+      "escalation_trigger": "KL_SURPRISE_0.41 > 0.25",
+      "schema_enforced": "xgrammar_v1_bounded_delta",
+      "bounded_parameter_deltas": {
+        "promo_gaming_propensity_delta": 0.28,
+        "peer_referral_contagion_delta": 0.30,
+        "repayment_trust_decay_delta": -0.11
+      },
+      "clamp_bounds": [-0.30, 0.30],
+      "arithmetic_mutation_permitted": false,
+      "distilled_surrogate_kl_drift": 0.062,
+      "qualitative_summary": "Agents observe low KYC friction on newly onboarded small-ticket QR codes and coordinate split-ticket circular cashback loops via peer messaging."
+    }
+
+* **Screen 4 Audit Manifest & Sensitivity Drivers (`Scenario A`):**
+  * *Sensitivity Tornado Drivers:* `WhatsApp Peer Ring Density (41%)`, `Merchant Collusion Threshold (33%)`, `Informal Liquidity Buffer (18%)`, `Missing BYOD Debt Covariate (8%)`.
+  * *Sim-to-Real Warning:* `Confidence 64% on Rural Ultra-Low-Income Decile (<₹12k/mo) — Conduct 150-user field phone audit (₹35k, 4 days) prior to national rollout.`
+  * *Run Manifest SHA:* `engine_sha: 9f4e2a1c` | `model_sha: qwen3-32b-q4_k_m-8c11` | `ipf_data_sha: ind_upi_v2_7a3d` | `seed: 42091847` | `third_party_egress: 0_BYTES`.
+
+---
+
+### 5.2 Scenario B: Municipal Transit Fare & EV Auto Subsidy Rollout
+
+* **Header Metadata & Calibration Comparison:**
+  * `Holdout MAPE:` **5.1%** (SimKernel) vs. **24.2%** (Naive LLM Swarm) vs. **18.7%** (Static OLS).
+  * `Runtime / Cost:` **12 min 10 sec** | **₹118 ($1.42)** | `Conservation Audit: PASS (Driver Subsidy Pool Δ ₹0.000)`.
+
+* **100-Tick Trajectory Checkpoint Array (`Scenario B` — Primary Metric: Peak Congestion Reduction Index [Higher = Better]; Secondary: Low-Income Commuter Regressive Defection %):**
+
+| Tick | Branch A (Status Quo) | Branch B Unmitigated (p50) | Branch B [p10, p90] | Branch C Mitigated (p50) | Shift-Worker Defection % | Event Note |
+| :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| `T=0` | `0.0` | `0.0` | `[0.0, 0.0]` | `0.0` | `2.1%` | Commuter & Fleet Init |
+| `T=30` | `1.2` | `1.2` | `[0.8, 1.6]` | `1.2` | `2.2%` | **CoW Fork Point (`T=30`)** |
+| `T=42` | `1.5` | `-3.8` | `[-5.9, -1.7]` | `+4.6` | `18.4%` | **Shock @ T=42: Rigid Shift-Hour Backlash to Cash Autos** |
+| `T=70` | `2.1` | `-7.4` | `[-10.2, -4.5]` | `+11.8` | `24.6%` | Unregulated 3-wheeler deadheading worsens bottlenecks |
+| `T=100` | `2.8` | `-9.1` | `[-12.6, -5.8]` | `+16.4` | `26.1%` | **Mitigated Branch C achieves +16.4 congestion drop cleanly** |
+
+* **Key Anomaly Cluster (`Scenario B`):** `Archetype K-112: Rigid-Shift Industrial & Domestic Workers (n = 1,680)` | `Price Elasticity: 0.92` | `Schedule Flexibility: 0.08` | *Bounded XGrammar Delta at T=42:* `"unregulated_cash_auto_shift_delta": +0.29`, `"ev_subsidy_capture_lag": +0.18`.
+* **Decision Verdict (`Scenario B`):** Unmitigated peak surcharge is **regressive**, pushing rigid-schedule low-income commuters onto cash autos and increasing congestion **+9.1%**. Mitigated **Branch C** (Targeted Digital Shift-Pass + Staggered EV Credit) unlocks **+16.4% peak relief** with **₹3.1 Cr annual fuel/subsidy efficiency gain**.
+
+---
+
+## 6. Builder Agent Execution Rules
+
+1. **Zero Dead Controls or Broken Links:** Every navigation tab, scenario toggle, slider, button, shock link, and export action in the spec must perform a visible, logical UI transition or state update. Do not render placeholder "Coming Soon" alerts or non-functional buttons.
+2. **100% Self-Contained Frontend State:** Build using React (or clean modular TypeScript + Tailwind/CSS variables + lightweight SVG/Canvas charting such as Recharts, SVG paths, or Chart.js) with zero external API fetches, zero backend databases, and zero runtime font dependencies that break offline (include clean system font fallbacks `'Inter', system-ui, sans-serif` and `'JetBrains Mono', monospace`).
+3. **Mandatory Projector Legibility (`1280×800` & `1920×1080`):** Optimize layout for desktop landscape viewports first so zero primary charts or comparison tables clip horizontally or require awkward scrollbars during a live projector demo. Ensure minimum `11.5px` font sizes and strict `tabular-nums` alignment on all tables and KPIs.
+4. **Honest Prototype Framing:** Keep the subtle `Prototype Mode (Simulated Client)` indicator visible in the top bar and preserve the explicit **Sim-to-Real Verification Warning** on Screen 4 so evaluators see technical maturity rather than exaggerated black-box hype.
+5. **Visual Fidelity to Design System:** Enforce exact hex values (`#F4F6F9`, `#FFFFFF`, `#0F172A`, `#2563EB`, `#D97706`, `#059669`, `#DC2626`), 1px `#CBD5E1` hairline borders, translucent posterior confidence washes around median chart lines, and strictly zero cartoon/sci-fi AI tropes.
+6. **Real Client-Side Export:** Implement an actual browser Blob download for `Download Run Manifest (.json)` and working `navigator.clipboard.writeText()` feedback toast for `Copy Audit SHA` so the presenter can demonstrate real artifact export live on stage.
